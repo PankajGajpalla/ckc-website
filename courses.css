@@ -1,0 +1,79 @@
+/* ===== OUR COURSES ===== */
+.cp-courses { padding: 80px 80px; background: #f5f7ff; }
+.cp-courses h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 4px; }
+.cp-subtitle {
+  font-size: 0.95rem; color: #6b7280;
+  margin-top: 6px; margin-bottom: 40px;
+  max-width: 760px; line-height: 1.75; font-weight: 400;
+  text-align: left;
+}
+.cp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.cp-card {
+  background: #fff; border-radius: 12px;
+  padding: 30px 24px 26px;
+  display: flex; flex-direction: column;
+  border: 1px solid #e0e4f5;
+  box-shadow: 0 2px 10px rgba(79,70,229,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.cp-card:hover { transform: translateY(-5px); box-shadow: 0 10px 32px rgba(79,70,229,0.13); }
+.cp-card h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem; font-weight: 700; color: #1e1b4b;
+  text-align: center; line-height: 1.4;
+  margin-bottom: 14px; padding-bottom: 14px;
+  border-bottom: 2px solid #f0f4ff;
+}
+.cp-desc p { font-size: 0.88rem; color: #6b7280; line-height: 1.78; margin-bottom: 10px; }
+.cp-meta {
+  list-style: none; margin-top: auto; padding-top: 16px;
+  display: flex; flex-direction: column; gap: 6px;
+  border-top: 1px solid #f0f4ff;
+}
+.cp-meta li { font-size: 0.85rem; color: #4f46e5; font-weight: 600; text-align: center !important; }
+
+/* ===== UPDATES ===== */
+.updates { padding: 80px 80px; background: #fff; }
+.updates h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 4px; }
+.updates-body { display: flex; gap: 60px; margin-top: 40px; align-items: flex-start; }
+.updates-image { flex: 0 0 320px; }
+.updates-image img {
+  width: 100%; height: 440px;
+  border-radius: 12px;
+  object-fit: cover; object-position: center;
+  box-shadow: 0 8px 32px rgba(79,70,229,0.12);
+  background: #d0d8e8;
+}
+.updates-list { flex: 1; display: flex; flex-direction: column; }
+.update-item { padding: 24px 0; display: flex; flex-direction: column; gap: 10px; }
+.update-item h3 { font-size: 1.15rem; font-weight: 700; color: #4f46e5; }
+.update-item p  { font-size: 0.92rem; color: #6b7280; line-height: 1.75; }
+.update-divider { border: none; border-top: 1px solid #e5e7eb; }
+
+/* ================================================================
+   RESPONSIVE — TABLET
+================================================================ */
+@media (max-width: 1024px) {
+  .cp-courses, .updates { padding: 60px 40px; }
+  .cp-grid { grid-template-columns: repeat(2, 1fr); }
+  .updates-image { flex: 0 0 260px; }
+}
+
+/* ================================================================
+   RESPONSIVE — MOBILE
+================================================================ */
+@media (max-width: 768px) {
+  .cp-courses, .updates { padding: 48px 20px; }
+  .cp-grid { grid-template-columns: 1fr; gap: 16px; }
+  .cp-card { padding: 24px 20px 22px; }
+  .cp-card h3 { font-size: 0.97rem; }
+  .updates-body { flex-direction: column; gap: 28px; }
+  .updates-image { flex: none; width: 100%; }
+  .updates-image img { height: 260px; }
+  .update-item h3 { font-size: 1.05rem; }
+}
+
+@media (max-width: 480px) {
+  .cp-card h3 { font-size: 0.93rem; }
+  .cp-meta li { font-size: 0.82rem; }
+}

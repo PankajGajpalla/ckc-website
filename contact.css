@@ -1,0 +1,93 @@
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  padding: 72px 80px 88px;
+  background: #fff;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.contact-section h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 4px; }
+
+/* Phone Banner */
+.phone-banner {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  border-radius: 12px; padding: 26px 20px;
+  text-align: center; margin: 32px 0 28px;
+  border: 1px solid #c7d2fe;
+}
+.phone-banner p {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  font-weight: 700; color: #1e1b4b; letter-spacing: 0.4px;
+}
+
+/* Map */
+.map-wrapper {
+  width: 100%; border-radius: 12px; overflow: hidden;
+  border: 1px solid #e0e4f5;
+  box-shadow: 0 4px 20px rgba(79,70,229,0.09);
+}
+.map-wrapper iframe { display: block; }
+
+/* Address */
+.contact-address {
+  text-align: center !important; font-size: 0.97rem;
+  color: #1e1b4b; margin-top: 20px;
+  line-height: 1.6; font-weight: 600;
+}
+
+/* Detail cards row */
+.contact-details {
+  display: flex; flex-wrap: wrap;
+  margin-top: 48px;
+  border: 1px solid #e0e4f5;
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 2px 10px rgba(79,70,229,0.06);
+}
+.contact-detail-item {
+  display: flex; align-items: flex-start;
+  gap: 16px; flex: 1; min-width: 200px;
+  padding: 28px 24px; background: #fff;
+  border-right: 1px solid #e0e4f5;
+  transition: background 0.2s ease;
+}
+.contact-detail-item:last-child { border-right: none; }
+.contact-detail-item:hover { background: #f5f7ff; }
+.contact-icon { font-size: 1.4rem; color: #4f46e5; margin-top: 2px; flex-shrink: 0; }
+.contact-detail-label {
+  display: block; font-size: 0.72rem; color: #9ca3af;
+  text-transform: uppercase; letter-spacing: 0.9px;
+  font-weight: 600; margin-bottom: 5px;
+}
+.contact-detail-value {
+  display: block; font-size: 0.92rem;
+  color: #1e1b4b; font-weight: 600;
+  transition: color 0.2s; word-break: break-word;
+}
+a.contact-detail-value:hover { color: #4f46e5; }
+
+/* ================================================================
+   RESPONSIVE — TABLET
+================================================================ */
+@media (max-width: 1024px) {
+  .contact-section { padding: 56px 40px 72px; }
+}
+
+/* ================================================================
+   RESPONSIVE — MOBILE
+================================================================ */
+@media (max-width: 768px) {
+  .contact-section { padding: 44px 20px 60px; }
+  .phone-banner { padding: 20px 16px; margin: 24px 0 22px; }
+  .phone-banner p { font-size: 0.97rem; }
+  .map-wrapper iframe { height: 300px; }
+  .contact-address { font-size: 0.9rem; }
+  .contact-details { flex-direction: column; }
+  .contact-detail-item { border-right: none; border-bottom: 1px solid #e0e4f5; min-width: unset; }
+  .contact-detail-item:last-child { border-bottom: none; }
+  .contact-detail-value { font-size: 0.88rem; }
+}
+
+@media (max-width: 480px) {
+  .phone-banner p { font-size: 0.88rem; letter-spacing: 0; }
+  .contact-detail-item { padding: 20px 16px; }
+}
