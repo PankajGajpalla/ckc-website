@@ -1,62 +1,103 @@
+/* ===== CONTACT HERO ===== */
+.contact-hero {
+  min-height: 400px;
+  background: url('images/aboutpage-banner.jpg') center/cover no-repeat;
+  background-color: #1e1b4b;
+  display: flex; align-items: center;
+  position: relative;
+}
+.contact-hero::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(20,18,60,0.85) 0%, rgba(79,70,229,0.45) 50%, rgba(20,18,60,0.35) 100%);
+}
+.contact-hero-overlay {
+  position: relative; z-index: 1;
+  padding: 56px 80px;
+  color: #fff;
+  max-width: 780px; margin: 0 auto; text-align: center;
+}
+.contact-hero-overlay .hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  animation: slideDown 0.8s ease forwards;
+}
+.contact-hero-overlay h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  font-weight: 800; margin-bottom: 16px;
+  color: #fff; line-height: 1.2;
+  animation: fadeInUp 0.8s ease 0.2s both;
+}
+.contact-hero-overlay h1 span {
+  background: linear-gradient(135deg, #818cf8, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.contact-hero-desc {
+  font-size: 0.97rem; opacity: 0.9; line-height: 1.75; text-align: center;
+  animation: fadeInUp 0.8s ease 0.4s both;
+}
+
 /* ===== CONTACT SECTION ===== */
 .contact-section {
-  padding: 72px 80px 88px;
-  background: #fff;
-  max-width: 1100px;
+  padding: 100px 80px;
+  background: #f5f7ff;
+}
+
+.contact-layout {
+  display: flex;
+  gap: 48px;
+  max-width: 1200px;
   margin: 0 auto;
-}
-.contact-section h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 4px; }
-
-/* Phone Banner */
-.phone-banner {
-  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
-  border-radius: 12px; padding: 26px 20px;
-  text-align: center; margin: 32px 0 28px;
-  border: 1px solid #c7d2fe;
-}
-.phone-banner p {
-  font-family: 'Poppins', sans-serif;
-  font-size: clamp(1rem, 2.5vw, 1.25rem);
-  font-weight: 700; color: #1e1b4b; letter-spacing: 0.4px;
+  align-items: flex-start;
 }
 
-/* Map */
-.map-wrapper {
-  width: 100%; border-radius: 12px; overflow: hidden;
-  border: 1px solid #e0e4f5;
-  box-shadow: 0 4px 20px rgba(79,70,229,0.09);
-}
-.map-wrapper iframe { display: block; }
-
-/* Address */
-.contact-address {
-  text-align: center !important; font-size: 0.97rem;
-  color: #1e1b4b; margin-top: 20px;
-  line-height: 1.6; font-weight: 600;
+/* LEFT SIDE: Info + Map */
+.contact-info-side {
+  flex: 1;
+  min-width: 0;
 }
 
-/* Detail cards row */
 .contact-details {
-  display: flex; flex-wrap: wrap;
-  margin-top: 48px;
+  display: flex; flex-direction: column;
+  gap: 0;
   border: 1px solid #e0e4f5;
-  border-radius: 12px; overflow: hidden;
-  box-shadow: 0 2px 10px rgba(79,70,229,0.06);
+  border-radius: 16px; overflow: hidden;
+  box-shadow: 0 2px 12px rgba(79,70,229,0.06);
+  margin-bottom: 28px;
+  background: #fff;
 }
 .contact-detail-item {
   display: flex; align-items: flex-start;
-  gap: 16px; flex: 1; min-width: 200px;
-  padding: 28px 24px; background: #fff;
-  border-right: 1px solid #e0e4f5;
+  gap: 16px;
+  padding: 24px 24px;
+  border-bottom: 1px solid #e0e4f5;
   transition: background 0.2s ease;
 }
-.contact-detail-item:last-child { border-right: none; }
+.contact-detail-item:last-child { border-bottom: none; }
 .contact-detail-item:hover { background: #f5f7ff; }
-.contact-icon { font-size: 1.4rem; color: #4f46e5; margin-top: 2px; flex-shrink: 0; }
+
+.contact-icon-wrap {
+  width: 48px; height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(79,70,229,0.1), rgba(129,140,248,0.1));
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  color: #4f46e5;
+}
 .contact-detail-label {
   display: block; font-size: 0.72rem; color: #9ca3af;
   text-transform: uppercase; letter-spacing: 0.9px;
-  font-weight: 600; margin-bottom: 5px;
+  font-weight: 600; margin-bottom: 4px;
 }
 .contact-detail-value {
   display: block; font-size: 0.92rem;
@@ -65,29 +106,116 @@
 }
 a.contact-detail-value:hover { color: #4f46e5; }
 
+/* Map */
+.map-wrapper {
+  width: 100%; border-radius: 16px; overflow: hidden;
+  border: 1px solid #e0e4f5;
+  box-shadow: 0 4px 20px rgba(79,70,229,0.09);
+}
+.map-wrapper iframe { display: block; }
+
+/* RIGHT SIDE: Form */
+.contact-form-side {
+  flex: 1;
+  min-width: 0;
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px 36px;
+  border: 1px solid #e0e4f5;
+  box-shadow: 0 4px 24px rgba(79,70,229,0.08);
+}
+.contact-form-side h2 {
+  font-size: 1.5rem; font-weight: 700; margin-bottom: 4px;
+}
+.form-desc {
+  color: #6b7280; font-size: 0.9rem; line-height: 1.7;
+  margin-bottom: 28px; text-align: left;
+}
+
+/* Form Styles */
+.contact-form {
+  display: flex; flex-direction: column; gap: 20px;
+}
+.form-group {
+  display: flex; flex-direction: column; gap: 6px;
+}
+.form-group label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.82rem; font-weight: 600;
+  color: #1e1b4b; letter-spacing: 0.2px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  padding: 12px 16px;
+  border: 1.5px solid #e0e4f5;
+  border-radius: 10px;
+  background: #f9fafb;
+  color: #374151;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.1);
+  background: #fff;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9ca3af;
+}
+.form-group select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.form-submit {
+  align-self: flex-start;
+  border: none;
+  margin-top: 4px;
+}
+
 /* ================================================================
    RESPONSIVE — TABLET
 ================================================================ */
 @media (max-width: 1024px) {
-  .contact-section { padding: 56px 40px 72px; }
+  .contact-section { padding: 72px 40px; }
+  .contact-layout { gap: 36px; }
+  .contact-form-side { padding: 32px 28px; }
 }
 
 /* ================================================================
    RESPONSIVE — MOBILE
 ================================================================ */
 @media (max-width: 768px) {
-  .contact-section { padding: 44px 20px 60px; }
-  .phone-banner { padding: 20px 16px; margin: 24px 0 22px; }
-  .phone-banner p { font-size: 0.97rem; }
-  .map-wrapper iframe { height: 300px; }
-  .contact-address { font-size: 0.9rem; }
-  .contact-details { flex-direction: column; }
-  .contact-detail-item { border-right: none; border-bottom: 1px solid #e0e4f5; min-width: unset; }
-  .contact-detail-item:last-child { border-bottom: none; }
+  .contact-hero { min-height: 340px; }
+  .contact-hero-overlay { padding: 40px 20px; }
+  .contact-hero-overlay h1 { font-size: 1.5rem; }
+  .contact-hero-desc { font-size: 0.9rem; }
+
+  .contact-section { padding: 48px 20px; }
+  .contact-layout { flex-direction: column; gap: 28px; }
+  .contact-form-side { padding: 28px 22px; }
+  .map-wrapper iframe { height: 260px; }
   .contact-detail-value { font-size: 0.88rem; }
 }
 
 @media (max-width: 480px) {
-  .phone-banner p { font-size: 0.88rem; letter-spacing: 0; }
-  .contact-detail-item { padding: 20px 16px; }
+  .contact-hero-overlay h1 { font-size: 1.3rem; }
+  .contact-detail-item { padding: 18px 16px; }
+  .contact-form-side { padding: 24px 18px; }
+  .form-group input,
+  .form-group select,
+  .form-group textarea { padding: 10px 14px; font-size: 0.88rem; }
 }

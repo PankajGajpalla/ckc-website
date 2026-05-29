@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -6,12 +6,13 @@
   <title>About Us – Career Knowledge Centre</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="about.css" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
 </head>
 <body>
 
   <div class="nav-overlay" id="navOverlay"></div>
 
-  <header class="navbar">
+  <header class="navbar" id="navbar">
     <div class="nav-brand">
       <img src="images/logo.png" alt="CKC Logo" class="nav-logo" />
       <div>
@@ -33,7 +34,7 @@
   <!-- HERO -->
   <section class="about-hero">
     <div class="about-hero-overlay">
-      <p class="about-hero-sub">Your Gateway to Top MBA &amp; Law Colleges</p>
+      <span class="hero-badge">About CKC</span>
       <h1>Crack CAT, CLAT, CUET, IPMAT with Expert Guidance</h1>
       <p class="about-hero-desc">Join Career Knowledge Centre (CKC) and prepare for top entrance exams with experienced faculty, structured courses, and regular mock tests. Start your journey towards success today.</p>
     </div>
@@ -41,14 +42,15 @@
 
   <!-- HOW WE STARTED -->
   <section class="how-started">
-    <div class="how-left">
+    <div class="how-left reveal-left">
+      <span class="section-label">Our Story</span>
       <h2>How we started</h2>
       <div class="underline"></div>
       <img src="images/how-started.jpg" alt="CKC Students" class="how-img" />
       <p>Career Knowledge Centre (CKC) is a leading coaching institute in Bhilai offering expert preparation for MBA and Law entrance exams like CAT, CMAT, XAT, CUET, and CLAT. We provide structured courses designed to help students crack top competitive exams.</p>
       <p>With experienced faculty, regular mock tests, and personalized mentorship, we ensure every student gets proper guidance and support. Our goal is to help you achieve your dream college through smart preparation and consistent effort.</p>
     </div>
-    <div class="how-right">
+    <div class="how-right reveal-right">
       <div class="how-stat">
         <span class="how-stat-label">Students Trained</span>
         <span class="how-stat-value">100+</span>
@@ -73,32 +75,28 @@
 
   <!-- MISSION AND VISION -->
   <section class="mission">
-    <div class="mission-left">
+    <div class="mission-left reveal-left">
+      <span class="section-label">Our Purpose</span>
       <h2>Our Mission and Vision</h2>
       <div class="underline"></div>
       <p>At Career Knowledge Centre (CKC), our mission is to empower students with the right knowledge, skills, and guidance required to excel in competitive exams like CAT, CMAT, XAT, CUET, and CLAT. We believe that every student has the potential to succeed when provided with the right direction, structured learning, and consistent support.</p>
       <p>Our approach focuses on building strong fundamentals, enhancing analytical thinking, and developing effective exam strategies. Through regular mock tests, performance analysis, and personalized mentorship, we ensure that students not only prepare well but also gain the confidence to perform under pressure.</p>
       <p>Our vision is to be recognized as a trusted and result-oriented institute that consistently produces successful candidates for top colleges across India. We aim to create a motivating and disciplined learning environment where students are encouraged to push their limits and achieve their academic and career goals.</p>
     </div>
-    <div class="mission-right">
+    <div class="mission-right reveal-right">
       <img src="images/mission.jpg" alt="Mission seminar" class="mission-img" />
     </div>
   </section>
 
   <!-- EDUCATORS -->
   <section class="educators">
-    <h2>Advance Studies Educators</h2>
-    <div class="underline"></div>
+    <div class="reveal">
+      <span class="section-label">Our Faculty</span>
+      <h2>Advance Studies Educators</h2>
+      <div class="underline"></div>
+    </div>
     <div class="educators-grid">
-      <div class="educator-card">
-        <img src="images/prashant.jpg" alt="Prashant Sir" />
-        <div class="educator-info">
-          <h3>Prashant Sir</h3>
-          <span class="educator-exp">8+ Years Experience</span>
-          <span class="educator-subject">General Studies &amp; Current Affairs</span>
-        </div>
-      </div>
-      <div class="educator-card">
+      <div class="educator-card reveal delay-1">
         <img src="images/vijay.jpg" alt="Vijay Das Sir" />
         <div class="educator-info">
           <h3>Vijay Das Sir</h3>
@@ -106,7 +104,15 @@
           <span class="educator-subject">Quantitative Aptitude &amp; Logical Reasoning</span>
         </div>
       </div>
-      <div class="educator-card">
+      <div class="educator-card reveal delay-2">
+        <img src="images/prashant.jpg" alt="Prashant Sir" />
+        <div class="educator-info">
+          <h3>Prashant Sir</h3>
+          <span class="educator-exp">8+ Years Experience</span>
+          <span class="educator-subject">General Studies &amp; Current Affairs</span>
+        </div>
+      </div>
+      <div class="educator-card reveal delay-3">
         <img src="images/krishna.jpg" alt="Krishna Sir" />
         <div class="educator-info">
           <h3>Krishna Sir</h3>
@@ -120,32 +126,35 @@
   <!-- WHAT WE OFFER -->
   <section class="what-offer">
     <div class="offer-left">
-      <h2>What we offer our students</h2>
-      <div class="underline"></div>
+      <div class="reveal">
+        <span class="section-label">Our Services</span>
+        <h2>What we offer our students</h2>
+        <div class="underline"></div>
+      </div>
       <div class="offer-grid">
-        <div class="offer-card">
+        <div class="offer-card reveal delay-1">
           <h3>Expert Faculty &amp; Mentorship</h3>
           <p>Learn from experienced teachers who provide personalized guidance, doubt-solving sessions, and complete support throughout your preparation journey.</p>
           <a href="contact.html" class="btn btn-primary">Learn More</a>
         </div>
-        <div class="offer-card">
+        <div class="offer-card reveal delay-2">
           <h3>Structured Courses &amp; Study Material</h3>
           <p>Get well-designed courses covering CAT, CLAT, CUET, and other exams along with updated study material and exam-focused content.</p>
           <a href="courses.html" class="btn btn-primary">Learn More</a>
         </div>
-        <div class="offer-card">
+        <div class="offer-card reveal delay-3">
           <h3>Regular Mock Tests &amp; Analysis</h3>
           <p>Practice with regular mock tests, analyze your performance, and improve your weak areas with detailed feedback and guidance with experts.</p>
           <a href="contact.html" class="btn btn-primary">Learn More</a>
         </div>
-        <div class="offer-card">
+        <div class="offer-card reveal delay-4">
           <h3>Career Guidance &amp; Support</h3>
           <p>Get complete career guidance, exam strategy, and motivation to stay focused and achieve your target college successfully.</p>
           <a href="contact.html" class="btn btn-primary">Learn More</a>
         </div>
       </div>
     </div>
-    <div class="offer-right">
+    <div class="offer-right reveal-right">
       <img src="images/institute.jpg" alt="CKC Institute" />
     </div>
   </section>
@@ -165,22 +174,31 @@
         <p>An opportunity to learn and experience.</p>
       </div>
       <div class="footer-social">
-        <p class="footer-section-title">Connect with us :-</p>
+        <p class="footer-section-title">Connect with us</p>
         <div class="social-icons">
           <a href="https://www.facebook.com/share/177VXTvdST/" class="social-icon facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
           <a href="https://youtube.com/@careerknowledgecentre?si=F6cmcIlsG2hGTbF0" class="social-icon youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg></a>
           <a href="https://www.instagram.com/careerknowledgecentre?igsh=MTAyODkwdnMxZ2lyMg==" class="social-icon instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="white" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path fill="#3d4f7c" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2"/></svg></a>
-          <a href="http://wa.me/8770380790" class="social-icon whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+          <a href="https://wa.me/918770380790" class="social-icon whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
         </div>
       </div>
       <div class="footer-contact">
-        <p class="footer-section-title">For General Information :-</p>
+        <p class="footer-section-title">For General Information</p>
         <a href="mailto:careerknowledgecentre6125@gmail.com" class="footer-email">careerknowledgecentre6125@gmail.com</a>
       </div>
     </div>
     <hr class="footer-divider" />
     <p class="footer-copy">&copy; 2025 Career Knowledge Centre. All rights reserved.</p>
   </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/918770380790" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
 
   <script src="nav.js"></script>
 </body>
