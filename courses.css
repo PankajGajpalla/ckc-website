@@ -37,10 +37,9 @@
   animation: fadeInUp 0.8s ease 0.2s both;
 }
 .courses-hero-overlay h1 span {
-  background: linear-gradient(135deg, #818cf8, #06b6d4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #fff;
+  border-bottom: 3px solid rgba(129,140,248,0.6);
+  padding-bottom: 2px;
 }
 .courses-hero-desc {
   font-size: 0.97rem; opacity: 0.9; line-height: 1.75; text-align: center;

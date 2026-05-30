@@ -339,10 +339,9 @@ p { text-align: justify; }
   animation: fadeInUp 0.8s ease 0.2s both;
 }
 .hero-overlay h1 span {
-  background: linear-gradient(135deg, #818cf8, #06b6d4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--white);
+  border-bottom: 3px solid rgba(129,140,248,0.6);
+  padding-bottom: 2px;
 }
 .hero-desc {
   font-size: clamp(1rem, 2.5vw, 1.15rem);
